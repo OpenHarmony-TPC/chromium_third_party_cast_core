@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "cast_core_public",
+        "License": "Apache-2.0",
+        "License File": "LICENSE",
+        "Version Number": "f5ee589bdaea60418f670fa176be15ccb9a34942",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/cast_core/public@f5ee589bdaea60418f670fa176be15ccb9a34942",
+        "Description": "第三方软件cast_core，Google Cast设备通信协议API"
+    }
+]
